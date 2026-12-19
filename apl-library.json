@@ -1,0 +1,20 @@
+{
+  "name": "era5cli",
+  "package": "era5cli",
+  "version": "1.0.0",
+  "title": "مكتبة era5cli للغة APL",
+  "description": "مكتبة era5cli للغة APL. كلمات عربية للغة APL تلف حزمة era5cli.",
+  "entry": "era5cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "era5cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "era5cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-era5cli"
+}
